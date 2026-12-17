@@ -1,0 +1,12 @@
+RUTA DEL CAZADOR MHW 5.0 — instalación web
+
+1. Antes de cambiar: exporta el respaldo JSON en Ruta y el catálogo en Monstruos.
+2. Publica TODOS los archivos de esta carpeta juntos, conservando sus nombres. Ejemplo: GitHub Pages (repositorio, Settings > Pages > Deploy from a branch, main / root). También puedes usar cualquier hosting estático HTTPS.
+3. Abre la URL HTTPS de index.html en Chrome. Menú ⋮ > Instalar aplicación / Agregar a pantalla de inicio. Si el navegador ofrece el botón interno Instalar aplicación, también sirve.
+4. Importa tu respaldo y, si hace falta, tu catálogo. El progreso queda en el almacenamiento de esa URL y navegador, no se sincroniza automáticamente.
+5. Después de la primera carga web, la interfaz principal puede funcionar sin conexión. Mapas externos, descarga inicial del catálogo y OCR pueden requerir Internet.
+
+Prueba local opcional: desde esta carpeta ejecuta python -m http.server 8000 y abre http://localhost:8000 en el mismo PC. No sirve abrir index.html desde WhatsApp para instalar la PWA.
+
+El HTML suelto es independiente y funciona como la versión anterior, sin instalación. No se ha publicado en un servidor público.
+Fuentes: Kiranico, MHWorldData, Monster Hunter Wiki, MDN; enlaces dentro de la aplicación. Los datos anteriores no se han auditado íntegramente.
